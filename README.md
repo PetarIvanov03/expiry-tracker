@@ -59,6 +59,7 @@ React &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Vite &nbsp;·&nbsp; GitHub Pages
 | :-- | :-- |
 | Screens | React, TypeScript, plain CSS |
 | Dates and calendars | Own code in `deadlines.ts`, no package, with tests |
+| Font | [Sofia Sans](https://github.com/lettersoup/Sofia-Sans), from this site, under the [Open Font License](frontend/public/licenses/sofia-sans.txt) |
 | Data | The browser, for now |
 | Hosting | GitHub Pages, only from `main` |
 
