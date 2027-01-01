@@ -7,7 +7,7 @@
 **What expires next in the family, and in how many days.**<br />
 Car insurance, vignette, inspection, documents, warranties. With a reminder in the phone's calendar.
 
-[![Checks](https://github.com/PetarIvanov03/srokove/actions/workflows/pages.yml/badge.svg?branch=develop)](https://github.com/PetarIvanov03/srokove/actions/workflows/pages.yml)
+[![Checks](https://github.com/PetarIvanov03/expiry-tracker/actions/workflows/pages.yml/badge.svg?branch=develop)](https://github.com/PetarIvanov03/expiry-tracker/actions/workflows/pages.yml)
 
 React &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Vite &nbsp;·&nbsp; GitHub Pages
 
@@ -16,7 +16,7 @@ React &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Vite &nbsp;·&nbsp; GitHub Pages
 <br />
 
 > [!NOTE]
-> **A test version:** [petarivanov03.github.io/srokove](https://petarivanov03.github.io/srokove/). Made-up data, kept only in your browser. Accounts and the database come after the family has tried it.
+> **A test version:** [petarivanov03.github.io/expiry-tracker](https://petarivanov03.github.io/expiry-tracker/). Made-up data, kept only in your browser. Accounts and the database come after the family has tried it.
 
 <p align="center">
   <picture>
@@ -85,7 +85,7 @@ npm test
 ## 🔁 Releases
 
 Work goes from `feature/*` into `develop`, the default branch. A merge of `develop` into `main` publishes the app.
-Each one gets a number by itself, `2026.12.1`, with a tag and a page under [Releases](https://github.com/PetarIvanov03/srokove/releases). The app shows it at the bottom.
+Each one gets a number by itself, `2026.12.1`, with a tag and a page under [Releases](https://github.com/PetarIvanov03/expiry-tracker/releases). The app shows it at the bottom.
 In **Settings → Pages** the source is **GitHub Actions**.
 
 ## 📚 Documents
