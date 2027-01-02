@@ -7,7 +7,7 @@ type Filter = 'all' | 'shared' | 'private'
 const FILTERS: [Filter, string][] = [['all', 'Всички'], ['shared', 'Общи'], ['private', 'Лични']]
 type Draft = Omit<Deadline, 'id'> & { id: string | null }
 declare const __VERSION__: string
-const REPORT = `https://petarivanov03.github.io/portfolio/report/?${new URLSearchParams({ app: 'srokove', v: __VERSION__ })}`
+const REPORT = `https://ivanovp.site/report/?${new URLSearchParams({ app: 'srokove', v: __VERSION__ })}`
 const empty = (): Draft => ({ id: null, kind: 'insurance', what: '', date: '', remind: KINDS.insurance.remind, isPrivate: false, owner: ME, note: '' })
 
 export function App() {

@@ -16,7 +16,7 @@ React &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; Vite &nbsp;·&nbsp; GitHub Pages
 <br />
 
 > [!NOTE]
-> **A test version:** [petarivanov03.github.io/expiry-tracker](https://petarivanov03.github.io/expiry-tracker/). Made-up data, kept only in your browser. Accounts and the database come after the family has tried it.
+> **A test version:** [expiry.ivanovp.site](https://expiry.ivanovp.site/). Made-up data, kept only in your browser. Accounts and the database come after the family has tried it.
 
 <p align="center">
   <picture>
