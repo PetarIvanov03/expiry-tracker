@@ -31,14 +31,16 @@ personal data here.
 ## Branches
 
 - `main` is what is live and is **the user's only**: never push to it, never open a pull request into it.
-- Work on `feature/<name>` from `develop`, pull request into `develop`. The user reviews and merges.
-- Never force-push, never use `--no-verify`.
+- Work on `feature/<name>` from `develop`: commit and push there without asking, once the checks pass. Show what changed
+  and ask before opening the pull request into `develop`. The user reviews and merges.
+- Never force-push, never use `--no-verify`. `.claude/hooks/guard.mjs` asks or refuses before a risky git command; it is a
+  shared copy, not changed here.
 - The number of a version is given by `.github/version.mjs` after a merge into `main`. Nobody types it, and that file is a copy:
   it is not changed here.
 
 ## Ask first
 
-Commits and pushes, the database and its rules, accounts, the shape of the saved data, a new package.
+A pull request, a commit outside `feature/*`, the database and its rules, accounts, the shape of the saved data, a new package.
 
 ## Checks
 
